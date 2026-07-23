@@ -1,0 +1,5 @@
+*.part
+*.tmp
+*.log
+Thumbs.db
+desktop.ini

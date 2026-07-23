@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ghost Download"
+  short_description: "Deploy Ghost Downloader and download files"
+  default_prompt: "Use $ghost-download to deploy Ghost Downloader if needed and download the requested files."
